@@ -1,0 +1,8 @@
+{
+  "name": "Everything Valerie Thrift",
+  "description": "Thrift Boutique in Warri — Curated luxury thrift fashion, retail, and wholesale clothing along Jakpa Road, Warri, Delta State, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

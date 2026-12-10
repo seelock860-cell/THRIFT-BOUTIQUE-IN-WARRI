@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-obsidian: #0a0a0a;
+  --color-charcoal: #171717;
+  --color-hotpink: #e6007a;
+  --color-hotpink-hover: #c8006a;
+  --color-lightgrey: #f4f4f5;
+  --color-hairline: #e4e4e7;
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-editorial {
+    font-family: var(--font-serif);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes whatsappPump {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0, 0, 0) scale(1.08);
+  }
+}
+
+@keyframes whatsappRing {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.6;
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1.32);
+    opacity: 0;
+  }
+}
+
+.animate-whatsapp-pump {
+  animation: whatsappPump 2.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+  will-change: transform;
+}
+
+.animate-whatsapp-ring {
+  animation: whatsappRing 2.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-whatsapp-pump,
+  .animate-whatsapp-ring {
+    animation: none;
+  }
+}
